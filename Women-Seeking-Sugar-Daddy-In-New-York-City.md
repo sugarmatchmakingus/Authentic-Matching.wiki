@@ -1,0 +1,1 @@
+At Authentic Matching, we understand that modern dating can be challenging, especially in a bustling metropolis like New York City. For [**women seeking a sugar daddy**](https://www.bizmaker.org/murrells-inlet-south-carolina-united-states/business-services/authentic-matching), finding the perfect match can be even more daunting. That's where we come in.
