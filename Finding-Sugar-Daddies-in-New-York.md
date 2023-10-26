@@ -23,7 +23,9 @@ These websites put much effort into matching you with the ideal partner while al
 _Most often, one of the following is how sugar dating in New York City happens:_ 
 
 **•** Internet dating services
+
 **•** Gyms
+
 **•** Cafés, bars, and restaurants
 
 Of course, using an internet platform expands your possibilities right away, casting a wider net to find the best sugar daddy for you. Wealthy individuals use these forums to meet up with young, ambitious women. 
